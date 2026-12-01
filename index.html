@@ -37,8 +37,8 @@
         tagline: "Transforming supply chain, ERP & TMS workflows through end-to-end project implementation, requirements engineering, Pan-India MIS reporting, and ANSI X12 data specifications.",
         location: "Chennai, India",
         email: "mailto:juswind.andrews@gmail.com",
-        linkedin: "https://www.linkedin.com/in/andrews-rajkumar/",
-        github: "https://github.com/Juswind/juswind.github.io/",
+        linkedin: "https://www.linkedin.com/in/andrews-rajkumar-393378249/",
+        github: "https://github.com/Juswind",
         youtube: "https://www.youtube.com/@AndrewsRajkumarEDI"
       },
 
@@ -73,20 +73,22 @@
           tags: ["Pan-India MIS", "P&L & Debtor Analysis", "SQL & Oracle", "Google Data Analytics"]
         },
         {
-          title: "B2B Freight Forwarding EDI X12 Integration Workflows",
-          category: "EDI X12 & Logistics",
-          description: "Translated complex customer and carrier business rules into structured ANSI X12 functional specifications and automated CargoWise data pipelines across 65+ global accounts.",
+          title: "Carton SSCC Scanner — Warehouse Intake & XML Utility",
+          category: "AI & Validation Tools",
+          repoUrl: "https://github.com/Juswind/carton-sscc-scanner",
+          description: "Android barcode-scanning intake utility built with Google AI Studio, CameraX, and Google ML Kit to replace costly handheld scanners at warehouse receiving docks and generate structured <CartonScan> XML payloads.",
           highlights: [
-            "Managed X12 004010 specifications (110, 210, 214, 310, 315, 850, 856) for Air & Ocean",
-            "Onboarded tier-one retail brands including J.Crew, Levi's, HanesBrands, and Bestseller",
-            "Eliminated manual re-keying and improved shipment milestone accuracy"
+            "Real-time GS1-128 / Code-128 SSCC scanning with manual fallback for damaged labels",
+            "Captures PO reference, local ISO timestamp, and Normal/Damaged cargo condition",
+            "Instant <CartonScan> XML transmission via HTTP POST webhook, clipboard, or Android Share"
           ],
-          tags: ["ANSI X12 (004010)", "CargoWise", "Altova MapForce", "Partner Onboarding"]
+          tags: ["GS1-128 / SSCC", "CameraX & ML Kit", "XML Integration", "Google AI Studio"]
         },
         {
           title: "ANSI X12 004010 EDI Validator Mobile App",
           category: "AI & Validation Tools",
-          description: "Designed and built an Android validation utility using Google AI Studio to help analysts and operations teams audit X12 payload structure and mandatory segments before testing.",
+          repoUrl: "https://github.com/Juswind/ansi-x12-edi-validator",
+          description: "Designed and built an Android validation utility using Google AI Studio to help analysts and operations teams audit X12 payload structure and mandatory segments before partner UAT.",
           highlights: [
             "Supports 110, 210, 214, 310, 315, 850, and 856 transaction sets (Version 004010)",
             "Audits ISA/IEA, GS/GE, and ST/SE control envelopes and detects missing qualifiers",
@@ -97,13 +99,25 @@
         {
           title: "CargoSurveyor: Visual Defect & Container Inspector",
           category: "AI & Validation Tools",
-          description: "Multimodal inspection assistant built with Google AI Studio and Jetpack Compose that cross-examines multi-angle container and cargo photos into a structured inspection report.",
+          repoUrl: "https://github.com/Juswind/cargosurveyor",
+          description: "Multimodal inspection assistant built with Google AI Studio and Jetpack Compose that cross-examines multi-angle container and cargo photos into a structured quality-assurance survey report.",
           highlights: [
             "Multi-angle photo correlation (front, rear doors, walls, HSS bolt seal)",
             "Structured Pass/Warn/Fail severity grading and corrective action steps",
             "Practical application of human-in-the-loop AI workflows for logistics QA"
           ],
           tags: ["Google AI Studio", "Multimodal AI", "Logistics QA", "Jetpack Compose"]
+        },
+        {
+          title: "B2B Freight Forwarding EDI X12 Integration Workflows",
+          category: "EDI X12 & Logistics",
+          description: "Translated complex customer and carrier business rules into structured ANSI X12 functional specifications and automated CargoWise data pipelines across 65+ global accounts.",
+          highlights: [
+            "Managed X12 004010 specifications (110, 210, 214, 310, 315, 850, 856) for Air & Ocean",
+            "Onboarded tier-one retail brands including J.Crew, Levi's, HanesBrands, and Bestseller",
+            "Eliminated manual re-keying and improved shipment milestone accuracy"
+          ],
+          tags: ["ANSI X12 (004010)", "CargoWise", "Altova MapForce", "Partner Onboarding"]
         },
         {
           title: "Supply Chain Process Improvement & BA Video Series",
@@ -161,6 +175,7 @@
         "Pan-India MIS & P&L Analysis",
         "Debtor & KPI Reporting",
         "ANSI X12 (004010) Specs",
+        "GS1-128 / SSCC & XML",
         "SQL & Oracle Databases",
         "Google AI Studio"
       ],
@@ -177,14 +192,14 @@
           answer: "Andrews solely spearheaded Pan-India MIS reporting at EFL Global, querying multi-million-record Oracle databases via SQL to deliver executive P&L analysis, debtor/aging analysis, and operational KPI reports. He is also a Google Certified Data Analyst with formal training in Microsoft Power BI."
         },
         {
+          question: "What mobile utilities has he built for supply chain operations?",
+          keywords: ["app", "android", "ai", "validator", "cargo", "sscc", "barcode", "scanner", "github"],
+          answer: "Using Google AI Studio, Andrews built three practical Android supply chain tools showcased on GitHub: (1) Carton SSCC Scanner for GS1-128 barcode intake and <CartonScan> XML generation, (2) ANSI X12 004010 EDI Validator for payload auditing, and (3) CargoSurveyor for multi-angle container defect inspections."
+        },
+        {
           question: "What certifications and domain credentials does he hold?",
           keywords: ["cert", "certificate", "cargowise", "ccp", "ccs", "cco", "google"],
           answer: "Andrews holds the full WiseTech Global trilogy—CargoWise Certified Professional (CCP), Specialist (CCS), and Operator (CCO)—alongside the Google Data Analytics Certificate, Project Management, and Microsoft Power BI training, backed by a PGDM from LIBA."
-        },
-        {
-          question: "How does he leverage ANSI X12 and AI tools?",
-          keywords: ["edi", "x12", "app", "android", "ai", "validator", "cargo"],
-          answer: "Andrews translates business rules into structured ANSI X12 (004010) specifications across 65+ global accounts and built two practical validation tools using Google AI Studio: the ANSI X12 EDI Validator app and CargoSurveyor for multi-angle container inspection."
         }
       ]
     };
@@ -292,7 +307,7 @@
           <span>Interactive Profile Assistant</span>
         </span>
         <h2 class="text-3xl font-bold text-white mb-2">Ask About My Experience</h2>
-        <p class="text-slate-400">Click a quick question below or type a topic (e.g., Business Analysis, MIS, CargoWise CCP, X12).</p>
+        <p class="text-slate-400">Click a quick question below or type a topic (e.g., Business Analysis, MIS, CargoWise CCP, SSCC Scanner).</p>
       </div>
 
       <div class="glass-card rounded-2xl overflow-hidden shadow-2xl">
@@ -306,7 +321,7 @@
               <i data-lucide="bot" class="w-4 h-4 text-slate-950"></i>
             </div>
             <div class="bg-slate-800/90 rounded-2xl rounded-tl-none px-4 py-3 text-sm text-slate-200 leading-relaxed">
-              Hello! I'm Andrews's portfolio assistant. Ask me about his Senior Business Analyst background, full-lifecycle project implementations, Pan-India MIS reporting, or CargoWise CCP credentials.
+              Hello! I'm Andrews's portfolio assistant. Ask me about his Senior Business Analyst background, full-lifecycle project implementations, Pan-India MIS reporting, or his supply chain mobile apps on GitHub.
             </div>
           </div>
         </div>
@@ -316,7 +331,7 @@
           <input
             id="chat-input"
             type="text"
-            placeholder="Ask about project implementation, MIS reporting, or CargoWise CCP..."
+            placeholder="Ask about project implementation, MIS reporting, or mobile apps..."
             class="flex-1 bg-slate-950 border border-slate-700 rounded-xl px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyan-500"
           />
           <button
@@ -426,6 +441,14 @@
           <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300 text-xs font-medium border border-slate-700/70">${t}</span>
         `).join("");
 
+        const repoLinkHtml = project.repoUrl ? `
+          <a href="${project.repoUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-cyan-500/10 hover:bg-cyan-500/20 text-cyan-300 text-xs font-semibold border border-cyan-500/30 transition">
+            <i data-lucide="github" class="w-3.5 h-3.5"></i>
+            <span>View on GitHub</span>
+            <i data-lucide="external-link" class="w-3 h-3"></i>
+          </a>
+        ` : "";
+
         grid.innerHTML += `
           <div class="glass-card rounded-2xl p-6 flex flex-col justify-between transition">
             <div>
@@ -433,6 +456,7 @@
                 <span class="px-2.5 py-1 rounded-md bg-cyan-500/10 text-cyan-300 text-xs font-semibold border border-cyan-500/20">
                   ${project.category}
                 </span>
+                ${repoLinkHtml}
               </div>
               <h3 class="text-xl font-bold text-white mb-2">${project.title}</h3>
               <p class="text-slate-400 text-sm leading-relaxed mb-4">${project.description}</p>
@@ -546,4 +570,3 @@
   </script>
 </body>
 </html>
-Processed and analysed in code
